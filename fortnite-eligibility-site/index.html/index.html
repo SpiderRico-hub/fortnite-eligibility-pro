@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fortnite Eligibility Checker</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>Fortnite Cup Eligibility Checker</h1>
+    <p>See instantly if you qualify for cash cups!</p>
+  </header>
+
+  <main>
+    <section class="input-section">
+      <h2>Add your tournaments</h2>
+      <div id="dates">
+        <input type="date" class="date-input" />
+      </div>
+      <div class="buttons">
+        <button onclick="addDate()">+ Add Tournament</button>
+        <button class="primary" onclick="calculate()">Check Eligibility</button>
+      </div>
+    </section>
+
+    <section id="result" class="result-section">
+      <!-- Results appear here -->
+    </section>
+  </main>
+
+  <footer>
+    <p>Not affiliated with Epic Games. Rules may change.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
